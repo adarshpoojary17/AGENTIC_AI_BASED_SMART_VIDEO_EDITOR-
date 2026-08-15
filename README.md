@@ -156,7 +156,7 @@ agentic-ai-smart-video-editor/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/agentic-ai-smart-video-editor.git
+git clone https://github.com/adarshpoojary_17/agentic-ai-smart-video-editor.git
 cd agentic-ai-smart-video-editor
 ```
 
@@ -307,7 +307,7 @@ This is an academic/research project and portfolio demonstration. Some agent ope
 
 ## 👤 Author
 
-**Ayush Ramesh Shetty**
+**Adarsh Jagdish Poojary**
 
 Bachelor of Engineering — Artificial Intelligence & Data Science
 
