@@ -307,7 +307,8 @@ This is an academic/research project and portfolio demonstration. Some agent ope
 
 ## 👤 Author
 
-**Adarsh Jagdish Poojary**
+**Adarsh Jagdish Poojary** 
+Co-developed with Ayush Ramesh Shetty, Tanmay Shigvan, Kunj Raut.
 
 Bachelor of Engineering — Artificial Intelligence & Data Science
 
